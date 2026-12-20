@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kurum Analiz Sistemleri (K.A.S.) — Eğitim kurumları için yapay zeka destekli sınav analizi, PDF/OCR okuma, birebir ders planlama ve veli bilgilendirme platformu." />
+  <meta name="author" content="Muhammed Çağrı İşcen" />
+  <title>Ana Sayfa | Kurum Analiz Sistemleri (K.A.S.)</title>
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Üst Bilgi ve Sabit Navigasyon Menüsü -->
+  <header id="ust-bilgi">
+    <div class="kapsayici ust-satir">
+      <a href="index.html" class="marka-link" title="Ana Sayfaya Dön">
+        <img src="images/favicon.png" alt="Kurum Analiz Sistemleri K.A.S. Logosu" class="marka-logo" />
+        <div class="marka-metin">
+          <span class="marka-ad">Kurum Analiz Sistemleri</span>
+          <span class="marka-alt">Yapay Zeka Destekli Eğitim Analizi</span>
+        </div>
+      </a>
+
+      <input type="checkbox" id="menu-kontrol" class="menu-kontrol" aria-label="Menüyü Aç veya Kapat" />
+      <label for="menu-kontrol" class="menu-dugme" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav id="ana-menu" aria-label="Ana Navigasyon">
+        <ul class="nav-listesi">
+          <li><a href="index.html" class="aktif">Ana Sayfa</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="hizmetler.html">Hizmetler</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+          <li><a href="iletisim.html#iletisim-formu" class="nav-cta">Ücretsiz Demo</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Ana İçerik Alanı -->
+  <main>
+    <!-- Hero Tanıtım Bölümü -->
+    <section id="hero">
+      <div class="kapsayici hero-grid">
+        <div>
+          <span class="ust-etiket">Yapay Zeka Destekli Eğitim Otomasyonu</span>
+          <h1>
+            Eğitim Kurumları İçin<br />
+            <span class="vurgulu-metin">Yapay Zeka Destekli</span> Kurum Analiz Sistemi
+          </h1>
+          <p class="hero-aciklama">
+            <strong>Kurum Analiz Sistemleri (K.A.S.)</strong>, dershaneler, özel öğretim kursları ve okullar için geliştirilmiş bütüncül bir <em>öğrenci takip ve sınav analiz</em> platformudur. Yüklediğiniz PDF deneme sınavı sonuçlarını saniyeler içinde işler, birebir ders programlarını çakışmasız planlar ve veli bilgilendirmelerini tek ekrandan yönetmenizi sağlar.
+          </p>
+
+          <div class="buton-grubu">
+            <a href="hizmetler.html" class="buton-birincil">Modülleri ve Paketleri İncele</a>
+            <a href="iletisim.html#iletisim-formu" class="buton-ikincil">14 Gün Ücretsiz Demo İste</a>
+          </div>
+
+          <!-- Öne Çıkan Performans Göstergeleri -->
+          <div class="istatistik-grid">
+            <div class="istatistik-kutu">
+              <span class="istatistik-deger mono-sayi">%94</span>
+              <span class="istatistik-baslik">Zaman Tasarrufu</span>
+              <span class="istatistik-alt">Sınav girişi ve raporlama</span>
+            </div>
+            <div class="istatistik-kutu">
+              <span class="istatistik-deger mono-sayi">3 Sn</span>
+              <span class="istatistik-baslik">PDF / OCR Analiz</span>
+              <span class="istatistik-alt">Otomatik öğrenci eşleştirme</span>
+            </div>
+            <div class="istatistik-kutu">
+              <span class="istatistik-deger mono-sayi">50+</span>
+              <span class="istatistik-baslik">Aktif Eğitim Kurumu</span>
+              <span class="istatistik-alt">Kesintisiz bulut altyapısı</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sağ Sütun: Marka Vitrini -->
+        <div class="hero-gorsel-kart">
+          <div class="hero-logo-cerceve">
+            <img src="images/kas-logo.png" alt="K.A.S. Kurum Analiz Sistemleri Kurumsal Amblemi" />
+          </div>
+          <div class="hero-rozet-satir">
+            <span><span class="canli-nokta"></span>Bulut Tabanlı Canlı Panel</span>
+            <span class="mono-sayi">TYT · AYT · LGS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Adımda Nasıl Çalışır? Bölümü (Sıralı Liste: ol/li) -->
+    <section id="nasil-calisir" class="bolum">
+      <div class="kapsayici">
+        <div class="bolum-baslik">
+          <span class="ust-etiket">Kurulum ve İşleyiş</span>
+          <h2>Kurum Analiz Sistemi 3 Adımda Nasıl Çalışır?</h2>
+          <p>
+            Sunucu kurulumu veya karmaşık entegrasyon süreçleri olmadan, kurumunuzu yalnızca <strong>üç temel adımda</strong> tamamen dijital yönetim düzenine taşıyabilirsiniz.
+          </p>
+        </div>
+
+        <ol class="surec-listesi">
+          <li>
+            <article class="kart">
+              <div>
+                <div class="kart-ust">
+                  <span class="adim-no">01</span>
+                  <span class="kart-etiket">Yönetici Kurulumu</span>
+                </div>
+                <h3>Saniyeler İçinde Dijitalleşin</h3>
+                <p>
+                  Kurum bilgilerinizi tanımlayarak yöneticilere özel bulut panelinizi anında aktif hale getirin. Kağıt evrak yükünü ve dağınık Excel dosyalarını geride bırakın.
+                </p>
+              </div>
+              <div class="kart-alt-bilgi">
+                <span>2 dakikadan kısa kurulum</span>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="kart">
+              <div>
+                <div class="kart-ust">
+                  <span class="adim-no">02</span>
+                  <span class="kart-etiket">Kadro ve Sınıf Yapısı</span>
+                </div>
+                <h3>Eğitim Kadronuzu Dahil Edin</h3>
+                <p>
+                  Öğretmen, rehberlik birimi, sınıf ve öğrenci kayıtlarını sisteme aktarın. Her kullanıcı rolü için <em>yetkilendirilmiş özel erişim</em> ekranları otomatik olarak oluşturulur.
+                </p>
+              </div>
+              <div class="kart-alt-bilgi">
+                <span>Rol bazlı güvenli giriş</span>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="kart">
+              <div>
+                <div class="kart-ust">
+                  <span class="adim-no">03</span>
+                  <span class="kart-etiket">Akıllı Süreç Yönetimi</span>
+                </div>
+                <h3>Analiz ve Birebir Gücünü Yönetin</h3>
+                <p>
+                  PDF deneme listelerini yükleyin, öğrenci net grafiklerini ve akademik risk uyarılarını inceleyin, velilere <strong>tek tıkla gelişim karnesi</strong> ulaştırın.
+                </p>
+              </div>
+              <div class="kart-alt-bilgi">
+                <span>Anlık karne ve takvim senkronizasyonu</span>
+              </div>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <hr class="bolum-ayirici" />
+
+    <!-- Öne Çıkan Platform Çözümleri -->
+    <section id="one-cikan-moduller" class="bolum">
+      <div class="kapsayici">
+        <div class="bolum-baslik">
+          <span class="ust-etiket">Çözüm Mimarisi</span>
+          <h2>Kurum Analiz Sistemi Hangi Problemleri Çözer?</h2>
+          <p>
+            Eğitim kurumlarının günlük operasyonlarında en çok zaman alan süreçleri tek bir çatı altında toplayarak yüksek doğruluk ve şeffaflık sunar.
+          </p>
+        </div>
+
+        <div class="iki-sutun-grid">
+          <article class="kart">
+            <div>
+              <div class="kart-ust">
+                <span class="adim-no">PDF</span>
+                <span class="kart-etiket">Yapay Zeka Motoru</span>
+              </div>
+              <h3>Hızlı Sınav ve PDF/OCR Okuma</h3>
+              <p>
+                TYT, AYT ve LGS deneme sınavı sonuç listelerini PDF formatında sisteme yükleyin. <strong>KAS.ai analiz motoru</strong> ders bazlı doğru, yanlış ve net değerlerini otomatik hesaplayarak ilgili öğrencilerle eşleştirir.
+              </p>
+            </div>
+            <div class="kart-alt-bilgi">
+              <span>TYT &amp; AYT</span>
+              <span>·</span>
+              <span>LGS Analizi</span>
+              <span>·</span>
+              <span>Konu Eksik Tespiti</span>
+            </div>
+          </article>
+
+          <article class="kart">
+            <div>
+              <div class="kart-ust">
+                <span class="adim-no">1-1</span>
+                <span class="kart-etiket">Akıllı Takvim</span>
+              </div>
+              <h3>Kişiselleştirilmiş Birebir Ders Planlama</h3>
+              <p>
+                Her öğrenciye özel haftalık etüt, soru çözüm ve rehberlik görüşmesi planlayın. Sistem aynı saat diliminde öğretmen veya öğrenci için <em>çift atama çakışmalarını</em> otomatik olarak engeller.
+              </p>
+            </div>
+            <div class="kart-alt-bilgi">
+              <span>Çakışma Kontrolü</span>
+              <span>·</span>
+              <span>Canlı Haftalık Program</span>
+            </div>
+          </article>
+
+          <article class="kart">
+            <div>
+              <div class="kart-ust">
+                <span class="adim-no">VL</span>
+                <span class="kart-etiket">Şeffaf İletişim</span>
+              </div>
+              <h3>Gelişmiş Veli Bilgilendirme Sistemi</h3>
+              <p>
+                Anlık deneme karnesi, haftalık gelişim grafikleri, öğretmen değerlendirme notları ve günlük yoklama bilgilerini veli portalına ve mesaj akışına düzenli biçimde iletin.
+              </p>
+            </div>
+            <div class="kart-alt-bilgi">
+              <span>Anlık Karne</span>
+              <span>·</span>
+              <span>Yoklama Takibi</span>
+              <span>·</span>
+              <span>Veli Portalı</span>
+            </div>
+          </article>
+
+          <article class="kart">
+            <div>
+              <div class="kart-ust">
+                <span class="adim-no">GÜV</span>
+                <span class="kart-etiket">Bulut Altyapısı</span>
+              </div>
+              <h3>Güvenli ve Çoklu Cihaz Uyumlu Altyapı</h3>
+              <p>
+                Kurum verileriniz rol bazlı yetkilendirme ve şifrelenmiş oturum mimarisiyle korunur. Yedekleme veya yerel sunucu bakımı gerektirmeden <strong>telefon, tablet ve masaüstünden</strong> kesintisiz erişim sağlar.
+              </p>
+            </div>
+            <div class="kart-alt-bilgi">
+              <span>Rol Bazlı Erişim</span>
+              <span>·</span>
+              <span>Responsive Arayüz</span>
+              <span>·</span>
+              <span>Anlık Yedekleme</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Canlı Panel Ekran Önizlemeleri (object-fit ve Görsel Kartlar) -->
+    <section id="sistem-onizleme" class="bolum bolum-beyaz">
+      <div class="kapsayici">
+        <div class="bolum-baslik-ortali">
+          <span class="ust-etiket">Sistem Arayüzü</span>
+          <h2>Kurum Analiz Panelinden Gerçek Ekranlar</h2>
+          <p>
+            Yönetici, öğretmen, rehberlik ve öğrenci rollerine özel tasarlanmış sade ve hız odaklı ekran tasarımlarımızı yakından inceleyin.
+          </p>
+        </div>
+
+        <div class="uc-sutun-grid">
+          <article class="gorsel-kart">
+            <div class="gorsel-kutu">
+              <img src="images/panel-yonetim.png" alt="K.A.S. Eğitim Kurumu Yönetim Merkezi Ekran Görüntüsü" />
+            </div>
+            <div class="gorsel-kart-govde">
+              <div>
+                <h3>Yönetici Kontrol Merkezi</h3>
+                <p>Toplam öğrenci, haftalık birebir atama sayısı, kurum başarı ortalaması ve son sınav sonuçlarını tek bakışta takip edin.</p>
+              </div>
+              <div class="kart-alt-bilgi">
+                <a href="hizmetler.html#moduller">Detaylı incele &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="gorsel-kart">
+            <div class="gorsel-kutu">
+              <img src="images/panel-grafik.png" alt="K.A.S. Sınav Net Gelişim Grafikleri ve Kurum Sınav Planı" />
+            </div>
+            <div class="gorsel-kart-govde">
+              <div>
+                <h3>Sınav Net Gelişim Grafikleri</h3>
+                <p>TYT, AYT ve LGS sınav türlerine göre ayrılmış ortalama net ve en yüksek net trendlerini takvim senkronizasyonuyla izleyin.</p>
+              </div>
+              <div class="kart-alt-bilgi">
+                <a href="hizmetler.html#moduller">Detaylı incele &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="gorsel-kart">
+            <div class="gorsel-kutu">
+              <img src="images/panel-pdf-okuyucu.png" alt="K.A.S. PDF Akıllı Sınav Okuyucu Ekranı" />
+            </div>
+            <div class="gorsel-kart-govde">
+              <div>
+                <h3>PDF Akıllı Sınav Okuyucu</h3>
+                <p>Yayınevi şablonunu seçin, sınav sonuç dosyasını sürükleyip bırakın; yapay zeka tüm öğrenci netlerini saniyeler içinde işlesin.</p>
+              </div>
+              <div class="kart-alt-bilgi">
+                <a href="hizmetler.html#moduller">Detaylı incele &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Alt Çağrı Bölümü (CTA) -->
+    <section class="bolum">
+      <div class="kapsayici">
+        <div class="cta-kutu">
+          <div>
+            <h2>Kurumunuzu Dijital Analiz Gücüyle Tanıştırın</h2>
+            <p>
+              Hiçbir ek kurulum maliyeti veya taahhüt olmadan <strong>14 gün ücretsiz deneme</strong> başlatın, öğrenci performans analizini canlı olarak deneyimleyin.
+            </p>
+          </div>
+          <div>
+            <a href="iletisim.html#iletisim-formu" class="buton-beyaz">Hemen Demo Başvurusu Yap</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Alt Bilgi (Footer) -->
+  <footer id="alt-bilgi">
+    <div class="kapsayici">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-baslik">Kurum Analiz Sistemleri (K.A.S.)</p>
+          <p>
+            Eğitim kurumlarında zaman tasarrufu, veri doğruluğu ve veli memnuniyeti sağlayan yapay zeka destekli yeni nesil bulut otomasyon platformu.
+          </p>
+        </div>
+
+        <div>
+          <p class="footer-baslik">Hızlı Bağlantılar</p>
+          <ul class="footer-liste">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="hizmetler.html">Hizmetler ve Paketler</a></li>
+            <li><a href="iletisim.html">İletişim ve Demo Formu</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-baslik">Öne Çıkan Modüller</p>
+          <ul class="footer-liste">
+            <li><a href="hizmetler.html#moduller">PDF/OCR Sınav Okuyucu</a></li>
+            <li><a href="hizmetler.html#moduller">Birebir Ders Planlama</a></li>
+            <li><a href="hizmetler.html#moduller">Akademik Risk Analizi</a></li>
+            <li><a href="hizmetler.html#paketler">Üyelik Paketleri</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-baslik">İletişim Bilgileri</p>
+          <ul class="footer-liste">
+            <li>E-posta: <a href="mailto:kurumanalizsistemleri@gmail.com">kurumanalizsistemleri@gmail.com</a></li>
+            <li>Web: kurumanaliz.com</li>
+            <li>Adres: Esentepe Mah. Büyükdere Cad.<br />No:127 Şişli / İstanbul</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-alt-satir">
+        <span>&copy; 2026 Kurum Analiz Sistemleri (K.A.S.). Tüm hakları saklıdır.</span>
+        <span>MBLP107 Web Tasarım Final Projesi — Muhammed Çağrı İşcen</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

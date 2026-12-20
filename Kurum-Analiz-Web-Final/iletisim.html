@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kurum Analiz Sistemleri (K.A.S.) iletişim bilgileri, sıkça sorulan sorular ve 14 günlük ücretsiz demo başvuru formu." />
+  <meta name="author" content="Muhammed Çağrı İşcen" />
+  <title>İletişim ve Demo Başvurusu | Kurum Analiz Sistemleri (K.A.S.)</title>
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Üst Bilgi ve Sabit Navigasyon Menüsü -->
+  <header id="ust-bilgi">
+    <div class="kapsayici ust-satir">
+      <a href="index.html" class="marka-link" title="Ana Sayfaya Dön">
+        <img src="images/favicon.png" alt="Kurum Analiz Sistemleri K.A.S. Logosu" class="marka-logo" />
+        <div class="marka-metin">
+          <span class="marka-ad">Kurum Analiz Sistemleri</span>
+          <span class="marka-alt">Yapay Zeka Destekli Eğitim Analizi</span>
+        </div>
+      </a>
+
+      <input type="checkbox" id="menu-kontrol" class="menu-kontrol" aria-label="Menüyü Aç veya Kapat" />
+      <label for="menu-kontrol" class="menu-dugme" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav id="ana-menu" aria-label="Ana Navigasyon">
+        <ul class="nav-listesi">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="hizmetler.html">Hizmetler</a></li>
+          <li><a href="iletisim.html" class="aktif">İletişim</a></li>
+          <li><a href="iletisim.html#iletisim-formu" class="nav-cta">Ücretsiz Demo</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Ana İçerik Alanı -->
+  <main>
+    <!-- Sayfa Başlık Bantı -->
+    <section class="sayfa-bant">
+      <div class="kapsayici">
+        <div class="ekmek-kirintisi">
+          <a href="index.html">Ana Sayfa</a>
+          <span>/</span>
+          <span>İletişim ve Demo Başvurusu</span>
+        </div>
+        <span class="ust-etiket">İletişim &amp; Destek</span>
+        <h1>Kurumunuz İçin Ücretsiz Demo Talep Edin</h1>
+        <p>
+          Platform hakkında sorularınızı iletmek veya <strong>14 günlük ücretsiz deneme hesabı</strong> oluşturmak için aşağıdaki iletişim kanallarımızı ve <em>demo başvuru formumuzu</em> kullanabilirsiniz.
+        </p>
+      </div>
+    </section>
+
+    <!-- İletişim Bilgileri ve Başvuru Formu -->
+    <section class="bolum">
+      <div class="kapsayici iletisim-grid">
+        <!-- Sol Sütun: İletişim Bilgileri -->
+        <article id="kurum-bilgi" class="iletisim-kart">
+          <span class="ust-etiket">Doğrudan İletişim</span>
+          <h2>Bize Ulaşın</h2>
+          <p>
+            Eğitim danışmanlığı ve teknik kurulum ekibimiz hafta içi her gün kurumunuzun dijital geçiş sürecinde yanınızdadır.
+          </p>
+
+          <div class="bilgi-satir">
+            <span class="bilgi-etiket">E-posta Adresi</span>
+            <span class="bilgi-deger">
+              <a href="mailto:kurumanalizsistemleri@gmail.com">kurumanalizsistemleri@gmail.com</a>
+            </span>
+          </div>
+
+          <div class="bilgi-satir">
+            <span class="bilgi-etiket">Çalışma Saatleri</span>
+            <span class="bilgi-deger">Pazartesi – Cumartesi · 09:00 – 18:30</span>
+          </div>
+
+          <div class="bilgi-satir">
+            <span class="bilgi-etiket">Merkez Ofis Adresi</span>
+            <span class="bilgi-deger">Esentepe Mah. Büyükdere Cad. No:127<br />Şişli / İstanbul</span>
+          </div>
+
+          <hr />
+
+          <h3>Demo Süreci Nasıl İlerler?</h3>
+          <ol>
+            <li><strong>Başvuru:</strong> Sağdaki formu kurum bilgilerinizle doldurup gönderin.</li>
+            <li><strong>Kurulum:</strong> Ekibimiz <em>24 saat içinde</em> kurumunuza özel demo panelini hazırlar.</li>
+            <li><strong>Canlı Tanıtım:</strong> Örnek bir deneme sınavı PDF'i yükleyerek sistemi birlikte test ederiz.</li>
+          </ol>
+        </article>
+
+        <!-- Sağ Sütun: HTML5 İletişim & Demo Formu -->
+        <article id="iletisim-formu">
+          <span class="ust-etiket">Ücretsiz Deneme Formu</span>
+          <h2>Kurum Demo ve İletişim Formu</h2>
+          <p>
+            Tüm zorunlu alanları doldurarak kurumunuza özel canlı demo talebinizi hemen iletebilirsiniz.
+          </p>
+
+          <form action="#basvuru-alindi" method="get">
+            <div class="form-satir-iki">
+              <div class="form-grubu">
+                <label for="ad-soyad">Yetkili Adı Soyadı *</label>
+                <input type="text" id="ad-soyad" name="ad_soyad" placeholder="Örn: Ahmet Yılmaz" required />
+              </div>
+
+              <div class="form-grubu">
+                <label for="kurum-adi">Kurum Adı *</label>
+                <input type="text" id="kurum-adi" name="kurum_adi" placeholder="Örn: Gelecek Özel Öğretim Kursu" required />
+              </div>
+            </div>
+
+            <div class="form-satir-iki">
+              <div class="form-grubu">
+                <label for="eposta">Kurumsal E-posta *</label>
+                <input type="email" id="eposta" name="eposta" placeholder="ornek@kurumunuz.com" required />
+              </div>
+
+              <div class="form-grubu">
+                <label for="telefon">Telefon Numarası *</label>
+                <input type="tel" id="telefon" name="telefon" placeholder="05XX XXX XX XX" required />
+              </div>
+            </div>
+
+            <div class="form-satir-iki">
+              <div class="form-grubu">
+                <label for="kurum-turu">Kurum Türü *</label>
+                <select id="kurum-turu" name="kurum_turu" required>
+                  <option value="" disabled selected>Kurum türünü seçiniz</option>
+                  <option value="kurs">Özel Öğretim Kursu / Dershane</option>
+                  <option value="etut">VIP Etüt ve Koçluk Merkezi</option>
+                  <option value="kolej">Özel Okul / Kolej</option>
+                  <option value="bireysel">Bireysel Eğitim Koçu</option>
+                </select>
+              </div>
+
+              <div class="form-grubu">
+                <label for="paket-secimi">İlgilenilen Paket *</label>
+                <select id="paket-secimi" name="paket_secimi" required>
+                  <option value="" disabled selected>Paket seçiniz</option>
+                  <option value="mikro">Mikro Paket (0–25 Öğrenci · ₺750/ay)</option>
+                  <option value="bronz">Bronz Paket (26–50 Öğrenci · ₺1.250/ay)</option>
+                  <option value="gumus">Gümüş Paket (51–100 Öğrenci · ₺1.999/ay)</option>
+                  <option value="platin">Platin Paket (101–200 Öğrenci · ₺2.999/ay)</option>
+                  <option value="kurumsal">Kurumsal / Çoklu Şube (200+ Öğrenci)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-grubu">
+              <label for="ogrenci-sayisi">Tahmini Aktif Öğrenci Sayısı</label>
+              <input type="number" id="ogrenci-sayisi" name="ogrenci_sayisi" min="1" max="5000" placeholder="Örn: 120" />
+            </div>
+
+            <div class="form-grubu">
+              <label for="mesaj">Mesajınız ve İhtiyaçlarınız *</label>
+              <textarea id="mesaj" name="mesaj" placeholder="Kurumunuzun ihtiyaç duyduğu modülleri, sınav türlerini veya sormak istediğiniz detayları yazabilirsiniz..." required></textarea>
+            </div>
+
+            <div class="onay-satiri">
+              <input type="checkbox" id="kvkk-onay" name="kvkk_onay" required />
+              <label for="kvkk-onay">
+                İletişim bilgilerimin yalnızca demo tanıtımı ve bilgilendirme amacıyla işlenmesini kabul ediyorum.
+              </label>
+            </div>
+
+            <div class="form-aksiyon">
+              <button type="submit" class="buton-birincil">Demo Başvurusunu Gönder</button>
+              <button type="reset" class="buton-ikincil">Formu Temizle</button>
+            </div>
+          </form>
+
+          <!-- Saf CSS :target ile Çalışan Onay Mesajı -->
+          <div id="basvuru-alindi" role="status">
+            <strong>Başvurunuz başarıyla alındı!</strong> K.A.S. danışmanlık ekibimiz en kısa sürede sizinle iletişime geçerek 14 günlük demo panelinizi aktif edecektir.
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <hr class="bolum-ayirici" />
+
+    <!-- Sıkça Sorulan Sorular -->
+    <section id="sss" class="bolum bolum-beyaz">
+      <div class="kapsayici">
+        <div class="bolum-baslik">
+          <span class="ust-etiket">Sıkça Sorulan Sorular</span>
+          <h2>Kurumların En Çok Merak Ettikleri</h2>
+          <p>
+            Kurulum, PDF sınav okuma, öğrenci/veli erişimi ve bulut güvenliği hakkında hızlı yanıtlar.
+          </p>
+        </div>
+
+        <div class="sss-grid">
+          <article class="sss-kart">
+            <h3>Sınav PDF'lerini sisteme nasıl yükleyebiliriz?</h3>
+            <p>
+              Yönetici panelindeki <strong>PDF Sınav Okuyucu</strong> sekmesine deneme sınavı sonuç dosyasını sürükleyip bırakabilirsiniz. Sistem tablo sütunlarını otomatik algılar ve öğrencilere eşleştirir.
+            </p>
+          </article>
+
+          <article class="sss-kart">
+            <h3>Sistemi kullanmak için ek bir sunucu veya kurulum gerekir mi?</h3>
+            <p>
+              Hayır. <strong>K.A.S.</strong> tamamen bulut tabanlıdır. Bilgisayar, tablet veya telefondan web tarayıcısı üzerinden doğrudan giriş yapabilirsiniz.
+            </p>
+          </article>
+
+          <article class="sss-kart">
+            <h3>Birebir ders programı çakışmaları nasıl önlenir?</h3>
+            <p>
+              Takvim modülü, aynı saat aralığında bir öğretmen veya öğrenciye iki farklı ders atanmasını otomatik olarak engeller ve çakışmasız haftalık program üretir.
+            </p>
+          </article>
+
+          <article class="sss-kart">
+            <h3>Öğrenci ve veliler sonuçlarını nasıl görüntüler?</h3>
+            <p>
+              Kurum tarafından tanımlanan güvenli hesap bilgileriyle giriş yapan öğrenci ve veliler, kendi ekranlarından net gelişim grafiklerini ve ders programlarını <em>anlık</em> izleyebilir.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Alt Bilgi (Footer) -->
+  <footer id="alt-bilgi">
+    <div class="kapsayici">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-baslik">Kurum Analiz Sistemleri (K.A.S.)</p>
+          <p>
+            Eğitim kurumlarında zaman tasarrufu, veri doğruluğu ve veli memnuniyeti sağlayan yapay zeka destekli yeni nesil bulut otomasyon platformu.
+          </p>
+        </div>
+
+        <div>
+          <p class="footer-baslik">Hızlı Bağlantılar</p>
+          <ul class="footer-liste">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="hizmetler.html">Hizmetler ve Paketler</a></li>
+            <li><a href="iletisim.html">İletişim ve Demo Formu</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-baslik">Öne Çıkan Modüller</p>
+          <ul class="footer-liste">
+            <li><a href="hizmetler.html#moduller">PDF/OCR Sınav Okuyucu</a></li>
+            <li><a href="hizmetler.html#moduller">Birebir Ders Planlama</a></li>
+            <li><a href="hizmetler.html#moduller">Akademik Risk Analizi</a></li>
+            <li><a href="hizmetler.html#paketler">Üyelik Paketleri</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-baslik">İletişim Bilgileri</p>
+          <ul class="footer-liste">
+            <li>E-posta: <a href="mailto:kurumanalizsistemleri@gmail.com">kurumanalizsistemleri@gmail.com</a></li>
+            <li>Web: kurumanaliz.com</li>
+            <li>Adres: Esentepe Mah. Büyükdere Cad.<br />No:127 Şişli / İstanbul</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-alt-satir">
+        <span>&copy; 2026 Kurum Analiz Sistemleri (K.A.S.). Tüm hakları saklıdır.</span>
+        <span>MBLP107 Web Tasarım Final Projesi — Muhammed Çağrı İşcen</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
